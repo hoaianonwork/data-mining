@@ -1,8 +1,3 @@
-"""
-Ứng dụng web Streamlit (1 trang) dự báo rủi ro rời bỏ dịch vụ của khách hàng viễn thông.
-Môn: Khai phá Dữ liệu (CO3029) — Đề tài 01: Customer Churn Prediction
-"""
-
 import json
 from pathlib import Path
 
