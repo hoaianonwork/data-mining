@@ -1,8 +1,3 @@
-"""
-Script tải dữ liệu IBM Telco Customer Churn, tiền xử lý, huấn luyện & so sánh 4 mô hình,
-lưu Pipeline tốt nhất (pipeline.pkl), bảng điểm (metrics.json) và 20 khách hàng mẫu (sample_customers.csv).
-"""
-
 import json
 import os
 from pathlib import Path
@@ -27,7 +22,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import OneHotEncoder, StandardScaler
 from sklearn.tree import DecisionTreeClassifier
 
-# Các nguồn tải dữ liệu IBM Telco Customer Churn (dự phòng nhiều link)
+# Nguồn dữ liệu IBM Telco Customer Churn (dự phòng nhiều link)
 DATA_URLS = [
     "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/master/data/Telco-Customer-Churn.csv",
     "https://raw.githubusercontent.com/blastchar/telco-customer-churn/master/WA_Fn-UseC_-Telco-Customer-Churn.csv",
