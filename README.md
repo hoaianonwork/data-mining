@@ -47,7 +47,7 @@ pip install -r requirements.txt
 
 ## 3. Hướng dẫn chạy
 
-### Bước 1: Huấn luyện mô hình (tạo lại `pipeline.pkl`, `metrics.json`, `sample_customers.csv`)
+### Bước 1: Huấn luyện mô hình
 ```bash
 python app/model/train.py
 ```
